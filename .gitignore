@@ -1,0 +1,66 @@
+# .gitignore for thumbnail-generator project
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Backend
+backend/__pycache__/
+backend/*.pyc
+backend/venv/
+backend/.venv/
+backend/env/
+backend/.env
+backend/generated_images/
+backend/logs/
+backend/*.db
+backend/.pytest_cache/
+backend/.mypy_cache/
+
+# Frontend
+frontend/node_modules/
+frontend/.venv
+frontend/dist/
+frontend/build/
+frontend/.next/
+frontend/out/
+frontend/.cache/
+frontend/.env.local
+frontend/.env.*.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Dependencies
+npm-debug.log
+yarn-error.log
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# Miscellaneous
+.cache/
+temp/
+tmp/
+*.bak
